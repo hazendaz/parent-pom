@@ -35,3 +35,7 @@ __Declaration__
 # Fallback
 ./mvnw deploy -Dgpg.keyname=EDEA921A -Dgpg.useagent=true -DperformRelease=true 
 ```
+
+## Retired ##
+
+The upstream project was retired, only post fixes here were updates to bring it up to date at the time.  The underlying license plugin now directly handles all this.
